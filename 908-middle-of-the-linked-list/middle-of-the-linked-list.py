@@ -11,7 +11,7 @@ class Solution(object):
         """
         c=0
         temp=head
-        while temp:
+        while temp!=None:
             c=c+1
             temp=temp.next
         p=c//2
