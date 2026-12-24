@@ -14,8 +14,7 @@ class Solution(object):
         while temp!=None:
             c=c+1
             temp=temp.next
-        p=c//2
         temp=head
-        for i in range(p) :
+        for i in range(c//2) :
             temp=temp.next
         return temp
