@@ -6,4 +6,3 @@ class Solution(object):
             return 1+ self.numberOfSteps(num//2)
         else:
             return 1+ self.numberOfSteps(num-1)
-        return numberOfStep(num)
